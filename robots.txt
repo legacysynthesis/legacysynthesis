@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://legacysynthesis.com/sitemap.xml
